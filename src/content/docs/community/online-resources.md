@@ -76,6 +76,9 @@ Digital FPV system comparisons and reviews. One of the best resources for unders
 ### IntoFPV — intofpv.com
 A traditional forum for FPV discussion. Less active than Reddit/Discord but has deep archived threads and a knowledgeable community.
 
+### DIYFPV — diyfpv.com/discussions
+A community of about 29,000 pilots on the DIYFPV site. Discussions for builds and gear questions, a Troubleshoot section for fixing a problem with a quad, and a world map of flying spots shared by pilots.
+
 ## Tools and Apps
 
 ### Flight Preparation
@@ -85,6 +88,7 @@ A traditional forum for FPV discussion. Less active than Reddit/Discord but has 
 | **AirMap / Aloft** | LAANC authorization + airspace | iOS, Android |
 | **UAV Forecast** | Weather, KP index, satellite coverage for flying | iOS, Android |
 | **Google Earth** | Scout flying locations | Desktop, Mobile |
+| **DIYFPV Channel Organiser** | Assign video channels so several pilots can fly together without interference | Browser |
 
 ### Configuration
 | Tool | Purpose |
@@ -110,8 +114,24 @@ A traditional forum for FPV discussion. Less active than Reddit/Discord but has 
 | **TinkerCAD** | Simple browser-based 3D modeling |
 | **ecalc** | Motor/prop/battery calculator for planning builds |
 | **RotorBuilds** | Share and browse community build specs |
+| **DIYFPV Drone Builder** | Plan a build and its wiring with parts from a live-priced catalog |
+
+### Learning and Comparison
+| Tool | Purpose |
+|------|---------|
+| **DIYFPV FPV Drone Simulator** | Fly an FPV quad in the browser with your radio or a gamepad (free account) |
+| **DIYFPV Charger Simulator** | Practice charging a LiPo safely on a virtual ToolkitRC charger |
+| **DIYFPV Goggles Comparison** | Compare FPV goggles and video systems (DJI, Walksnail, HDZero, analog) side by side |
+| **DIYFPV MCP** | Connect ChatGPT or Claude to live FPV part prices and stock |
 
 ## Shopping
+
+### Price Comparison
+
+#### DIYFPV — diyfpv.com
+A free price-comparison catalog for FPV parts. Each product page lists the live price and stock at every store that carries it, from 150+ FPV stores based in 39 countries, so you can see who has a part in stock and what it costs before you order. It also has a store directory with each store's shipping coverage, a deals and coupon-code page, a drone builder for planning a parts list, and a used-gear marketplace.
+
+**Best for:** Finding a part in stock, comparing store prices, finding a store that ships to you.
 
 ### Major FPV Retailers
 | Store | Location | Notes |
@@ -128,6 +148,7 @@ A traditional forum for FPV discussion. Less active than Reddit/Discord but has 
 
 ### Used Gear
 - **r/fpv Buy/Sell Thread** (Reddit)
+- **DIYFPV Marketplace** (diyfpv.com/marketplace): free listings for used FPV gear, no fees or commissions
 - **Facebook FPV Buy/Sell/Trade groups**
 - **RCGroups Classifieds**
 - **eBay** (check seller ratings)
