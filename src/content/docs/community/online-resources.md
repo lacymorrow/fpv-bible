@@ -113,6 +113,13 @@ A traditional forum for FPV discussion. Less active than Reddit/Discord but has 
 
 ## Shopping
 
+### Price Comparison
+
+#### DIYFPV — diyfpv.com
+A free price-comparison catalog for FPV parts. Each product page lists the live price and stock at every store that carries it, from 150+ FPV stores based in 39 countries, so you can see who has a part in stock and what it costs before you order. It also has a drone builder for planning a parts list, and a used-gear marketplace.
+
+**Best for:** Finding a part in stock, comparing store prices, planning a build.
+
 ### Major FPV Retailers
 | Store | Location | Notes |
 |-------|----------|-------|
@@ -128,6 +135,7 @@ A traditional forum for FPV discussion. Less active than Reddit/Discord but has 
 
 ### Used Gear
 - **r/fpv Buy/Sell Thread** (Reddit)
+- **DIYFPV Marketplace** (diyfpv.com/marketplace): free listings for used FPV gear, no fees or commissions
 - **Facebook FPV Buy/Sell/Trade groups**
 - **RCGroups Classifieds**
 - **eBay** (check seller ratings)
